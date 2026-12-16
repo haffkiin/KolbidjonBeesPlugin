@@ -1,0 +1,14 @@
+name: KolbidjonBeesPlugin
+version: 1.0.0
+main: com.novisvet.bees.KolbidjonBeesPlugin
+api-version: '1.21'
+description: "Улучшенное пчеловодство: 10 сортов мёда со своими эффектами, апгрейд ульев (Ур. 1-3), инструменты пасечника и медовые крафты."
+commands:
+  bees:
+    description: Справочник пасечника и управление пчеловодством
+    usage: /bees [guide|info|give|reload]
+    aliases: [пчелы, пчёлы, пасека, мед, мёд]
+permissions:
+  kolbidjonbees.admin:
+    description: Выдача предметов и перезагрузка KolbidjonBeesPlugin
+    default: op
